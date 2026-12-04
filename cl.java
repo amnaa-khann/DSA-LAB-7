@@ -87,6 +87,15 @@ class CLL {
         }
         Current.Next= Current.Next.Next;
     }
+    public void sumOfNodes(CLL list) {
+        int sum = 0;
+        Node Current = First;
+        while (Current.Next != null) {
+            Current = Current.Next;
+            sum++;
+        }
+        System.out.println(sum);
+    }
     public void updateNode(int found, int replace) {
         if (isEmpty()) {
             return;
@@ -116,5 +125,8 @@ class CLL {
 class Main {
     public static void main(String[] args) {
         CLL list = new CLL();
+        list.createFirstNode(2);
+        list.createFirstNode(5);
+        list.sumOfNodes(list);
     }
 }
