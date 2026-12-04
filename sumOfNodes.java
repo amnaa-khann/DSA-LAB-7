@@ -59,7 +59,7 @@ class CLL {
         newNode.Next = First;
     }
 
-    public void insertBetween(int found, int insert) {
+    /*public void insertBetween(int found, int insert) {
         if (isEmpty()) {
             return;
         }
@@ -77,7 +77,7 @@ class CLL {
         Node newNode = new Node(insert);
         newNode.Next = Current.Next;
         Current.Next = newNode;
-    }
+    } */
 
     public void deleteFirst() {
         if (isEmpty()) {
@@ -118,7 +118,7 @@ class CLL {
         Current.Next = First;
     }
 
-    public void deleteBTW(int found) {
+    /*public void deleteBTW(int found) {
         if (isEmpty()) {
             return;
         }
@@ -137,7 +137,7 @@ class CLL {
         if (Current.Next != First) {
             Current.Next = Current.Next.Next;
         }
-    }
+    } */
 
     public void sumOfNodes(CLL list) {
         if (isEmpty()) {
@@ -156,7 +156,7 @@ class CLL {
         System.out.println(sum);
     }
 
-    public void updateNode(int found, int replace) {
+    /*public void updateNode(int found, int replace) {
         if (isEmpty()) {
             return;
         }
@@ -171,7 +171,7 @@ class CLL {
 
             Current = Current.Next;
         } while (Current != First);
-    }
+    } */
 
     public void displayNode() {
         System.out.println("DISPLAYING LIST:");
@@ -204,5 +204,14 @@ class Main {
 
         list.displayNode();
         list.sumOfNodes(list);
+
+        list.createLastNode(6);
+        list.createFirstNode(12);
+        list.createLastNode(0);
+        list.createLastNode(0);
+        list.displayNode();
+        list.deleteFirst();
+        list.deleteLast();
+        list.displayNode();
     }
 }
